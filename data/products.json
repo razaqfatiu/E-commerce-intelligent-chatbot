@@ -1,0 +1,1202 @@
+[
+  {
+    "productId": "P001",
+    "name": "Wireless Noise-Cancelling Headphones",
+    "description": "Over-ear Bluetooth headphones with active noise cancellation and 30-hour battery life.",
+    "price": 199.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P002",
+    "name": "True Wireless Earbuds",
+    "description": "Compact true wireless earbuds with charging case and IPX5 water resistance.",
+    "price": 89.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P003",
+    "name": "4K UHD Smart TV 55\"",
+    "description": "55-inch 4K UHD smart TV with HDR10+ and built-in streaming apps.",
+    "price": 599.0,
+    "category": "TV & Home Theater",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P004",
+    "name": "Mechanical Gaming Keyboard",
+    "description": "RGB backlit mechanical keyboard with hot-swappable switches and full-size layout.",
+    "price": 129.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P005",
+    "name": "Wireless Gaming Mouse",
+    "description": "Ergonomic wireless gaming mouse with 16000 DPI sensor and 8 programmable buttons.",
+    "price": 69.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P006",
+    "name": "27\" 144Hz Gaming Monitor",
+    "description": "27-inch QHD gaming monitor with 144Hz refresh rate and 1ms response time.",
+    "price": 329.99,
+    "category": "Gaming",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P007",
+    "name": "USB-C Laptop Docking Station",
+    "description": "USB-C dock with dual 4K HDMI, Ethernet, USB-A, and power delivery.",
+    "price": 149.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P008",
+    "name": "Portable SSD 1TB",
+    "description": "High-speed portable SSD with 1TB capacity and USB 3.2 Gen 2.",
+    "price": 139.99,
+    "category": "Storage",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P009",
+    "name": "Portable SSD 2TB",
+    "description": "High-speed portable SSD with 2TB capacity and USB 3.2 Gen 2.",
+    "price": 229.99,
+    "category": "Storage",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P010",
+    "name": "Smart Speaker with Voice Assistant",
+    "description": "Compact smart speaker with built-in voice assistant and multi-room audio support.",
+    "price": 59.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P011",
+    "name": "Smart LED Light Bulb (4-pack)",
+    "description": "Wi-Fi enabled smart bulbs with adjustable white and RGB colors, works with major assistants.",
+    "price": 39.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P012",
+    "name": "Robot Vacuum Cleaner",
+    "description": "Wi-Fi robot vacuum with mapping, scheduled cleaning, and self-charging dock.",
+    "price": 299.99,
+    "category": "Home Appliances",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P013",
+    "name": "Smartwatch Fitness Tracker",
+    "description": "Water-resistant smartwatch with heart rate monitor, GPS, and sleep tracking.",
+    "price": 149.99,
+    "category": "Wearables",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P014",
+    "name": "Wireless Charging Pad",
+    "description": "Fast wireless charging pad compatible with Qi-enabled phones and earbuds.",
+    "price": 29.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P015",
+    "name": "Bluetooth Portable Speaker",
+    "description": "Rugged portable Bluetooth speaker with 12-hour battery life and IPX7 rating.",
+    "price": 79.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P016",
+    "name": "Noise-Isolating Wired Earphones",
+    "description": "In-ear wired earphones with in-line microphone and noise-isolating tips.",
+    "price": 24.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P017",
+    "name": "15\" Ultrabook Laptop",
+    "description": "Lightweight 15-inch laptop with Intel i7, 16GB RAM, and 512GB SSD.",
+    "price": 1199.0,
+    "category": "Computers",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P018",
+    "name": "13\" Business Laptop",
+    "description": "13-inch business laptop with Intel i5, 8GB RAM, 256GB SSD, and fingerprint reader.",
+    "price": 899.0,
+    "category": "Computers",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P019",
+    "name": "Ergonomic Office Chair",
+    "description": "Adjustable ergonomic office chair with lumbar support and breathable mesh back.",
+    "price": 249.99,
+    "category": "Office",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P020",
+    "name": "Standing Desk Converter",
+    "description": "Height-adjustable standing desk converter for monitors and laptops.",
+    "price": 179.99,
+    "category": "Office",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P021",
+    "name": "1080p Webcam",
+    "description": "Full HD 1080p webcam with built-in microphone and privacy cover.",
+    "price": 49.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P022",
+    "name": "Wireless Presenter",
+    "description": "Wireless presentation remote with laser pointer and USB receiver.",
+    "price": 34.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P023",
+    "name": "External Hard Drive 4TB",
+    "description": "4TB external hard drive for backups and media storage.",
+    "price": 119.99,
+    "category": "Storage",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P024",
+    "name": "Gaming Console",
+    "description": "Next-gen gaming console with 1TB storage and 4K gaming support.",
+    "price": 499.0,
+    "category": "Gaming",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P025",
+    "name": "Wireless Controller",
+    "description": "Wireless game controller compatible with PC and popular consoles.",
+    "price": 59.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P026",
+    "name": "Smart Thermostat",
+    "description": "Wi-Fi enabled smart thermostat with learning mode and mobile app control.",
+    "price": 199.0,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P027",
+    "name": "Smart Security Camera",
+    "description": "Indoor/outdoor smart security camera with motion detection and night vision.",
+    "price": 129.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P028",
+    "name": "Action Camera 4K",
+    "description": "Waterproof 4K action camera with image stabilization and accessories kit.",
+    "price": 249.99,
+    "category": "Cameras",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P029",
+    "name": "Mirrorless Camera Kit",
+    "description": "Mirrorless camera with interchangeable lens, 24MP sensor, and 4K video.",
+    "price": 899.0,
+    "category": "Cameras",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P030",
+    "name": "Portable Projector",
+    "description": "Portable 1080p projector with built-in speakers and HDMI input.",
+    "price": 299.99,
+    "category": "TV & Home Theater",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P031",
+    "name": "USB-C Fast Charger 65W",
+    "description": "65W USB-C fast charger suitable for laptops, tablets, and smartphones.",
+    "price": 39.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P032",
+    "name": "Noise-Cancelling Office Headset",
+    "description": "Wired office headset with noise-cancelling microphone and in-line controls.",
+    "price": 59.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P033",
+    "name": "Curved Ultrawide Monitor 34\"",
+    "description": "34-inch curved ultrawide monitor with 1440p resolution and 100Hz refresh rate.",
+    "price": 449.99,
+    "category": "Computers",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P034",
+    "name": "Portable Laptop Stand",
+    "description": "Foldable aluminum laptop stand with adjustable height and cooling design.",
+    "price": 29.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P035",
+    "name": "Smart Wi-Fi Plug (2-pack)",
+    "description": "Smart plugs that let you control devices remotely and set schedules.",
+    "price": 24.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P036",
+    "name": "Mesh Wi-Fi Router System",
+    "description": "Tri-band mesh Wi-Fi system covering up to 5,000 sq ft.",
+    "price": 299.0,
+    "category": "Networking",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P037",
+    "name": "4-Bay NAS Enclosure",
+    "description": "Network-attached storage enclosure supporting up to four 3.5\" drives.",
+    "price": 399.0,
+    "category": "Storage",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P038",
+    "name": "USB-C Hub 8-in-1",
+    "description": "8-in-1 USB-C hub with HDMI, USB-A, SD card, and Ethernet ports.",
+    "price": 69.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P039",
+    "name": "Mechanical Gaming Mousepad",
+    "description": "Large RGB gaming mousepad with smooth cloth surface and stitched edges.",
+    "price": 39.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P040",
+    "name": "Streaming Microphone",
+    "description": "USB condenser microphone with cardioid pattern, ideal for streaming and podcasts.",
+    "price": 99.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P041",
+    "name": "Smart Light Strip 5m",
+    "description": "RGB smart LED light strip with app control and music sync.",
+    "price": 49.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P042",
+    "name": "Wireless Charging Power Bank",
+    "description": "10000mAh power bank with wireless charging and dual USB ports.",
+    "price": 59.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P043",
+    "name": "Bluetooth Keyboard and Mouse Combo",
+    "description": "Slim wireless keyboard and mouse combo with multi-device pairing.",
+    "price": 69.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P044",
+    "name": "Smart Door Lock",
+    "description": "Keyless smart door lock with keypad, app control, and auto-lock.",
+    "price": 199.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P045",
+    "name": "Drone with 4K Camera",
+    "description": "Compact drone with 4K camera, GPS, and 30-minute flight time.",
+    "price": 499.99,
+    "category": "Cameras",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P046",
+    "name": "Portable Bluetooth Projector",
+    "description": "Mini projector with Bluetooth audio output and 720p resolution.",
+    "price": 199.99,
+    "category": "TV & Home Theater",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P047",
+    "name": "Smart Bathroom Scale",
+    "description": "Smart scale tracking weight, BMI, and body composition via app.",
+    "price": 49.99,
+    "category": "Health",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P048",
+    "name": "Electric Standing Desk",
+    "description": "Electric height-adjustable standing desk with memory presets.",
+    "price": 399.99,
+    "category": "Office",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P049",
+    "name": "Noise-Reducing Floor Mat",
+    "description": "Anti-fatigue and noise-reducing floor mat for standing desks.",
+    "price": 79.99,
+    "category": "Office",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P050",
+    "name": "USB Podcast Audio Interface",
+    "description": "2-channel USB audio interface with XLR inputs and headphone monitoring.",
+    "price": 159.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P051",
+    "name": "Smart Air Purifier",
+    "description": "HEPA air purifier with Wi-Fi control and air quality sensor.",
+    "price": 229.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P052",
+    "name": "Cordless Handheld Vacuum",
+    "description": "Handheld vacuum cleaner with strong suction and detachable battery.",
+    "price": 99.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P053",
+    "name": "Smart Coffee Maker",
+    "description": "Wi-Fi-enabled coffee maker with programmable schedules and app control.",
+    "price": 149.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P054",
+    "name": "Portable Induction Cooktop",
+    "description": "Single-burner induction cooktop with touch controls and timer.",
+    "price": 129.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P055",
+    "name": "Smart LED Desk Lamp",
+    "description": "Dimmable LED desk lamp with color temperature adjustment and USB charging port.",
+    "price": 49.99,
+    "category": "Office",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P056",
+    "name": "Wireless Ergonomic Mouse",
+    "description": "Vertical ergonomic mouse with adjustable DPI and rechargeable battery.",
+    "price": 39.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P057",
+    "name": "Compact Mechanical Keyboard 60%",
+    "description": "60% mechanical keyboard with hot-swappable switches and RGB lighting.",
+    "price": 89.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P058",
+    "name": "Smart Ring Fitness Tracker",
+    "description": "Discreet smart ring that tracks sleep, heart rate, and activity.",
+    "price": 199.99,
+    "category": "Wearables",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P059",
+    "name": "Wireless Over-Ear Studio Headphones",
+    "description": "High-fidelity over-ear headphones designed for studio monitoring and mixing.",
+    "price": 249.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P060",
+    "name": "Smart Home Hub",
+    "description": "Central smart home hub that connects and automates multiple devices.",
+    "price": 129.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P061",
+    "name": "8K HDMI Cable 2m",
+    "description": "Ultra high-speed HDMI cable supporting 8K resolution and HDR.",
+    "price": 24.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P062",
+    "name": "Wireless Mechanical Number Pad",
+    "description": "Standalone wireless numeric keypad with mechanical switches.",
+    "price": 39.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P063",
+    "name": "Gaming Headset Stand with USB Hub",
+    "description": "Headset stand with built-in USB hub and RGB lighting.",
+    "price": 49.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P064",
+    "name": "Smart Garage Door Controller",
+    "description": "Device to control and monitor your garage door from anywhere via app.",
+    "price": 79.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P065",
+    "name": "Portable Solar Charger Panel",
+    "description": "Foldable solar panel for charging phones and small devices outdoors.",
+    "price": 99.99,
+    "category": "Outdoors",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P066",
+    "name": "Smart Water Bottle",
+    "description": "Hydration-tracking water bottle with reminders and app integration.",
+    "price": 59.99,
+    "category": "Health",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P067",
+    "name": "4K USB-C Portable Monitor",
+    "description": "Thin and lightweight 4K portable monitor powered via USB-C.",
+    "price": 329.99,
+    "category": "Computers",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P068",
+    "name": "Noise-Cancelling In-Ear Monitors",
+    "description": "Professional in-ear monitors with detachable cable and noise isolation.",
+    "price": 199.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P069",
+    "name": "Smart Bike Computer",
+    "description": "GPS bike computer with performance tracking and map navigation.",
+    "price": 249.99,
+    "category": "Sports",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P070",
+    "name": "Weatherproof Bluetooth Speaker",
+    "description": "Outdoor Bluetooth speaker with IP67 rating and 16-hour battery life.",
+    "price": 89.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P071",
+    "name": "Smart Video Doorbell",
+    "description": "Video doorbell with motion detection, night vision, and two-way audio.",
+    "price": 179.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P072",
+    "name": "Wireless Charging Car Mount",
+    "description": "Automatic clamping car mount with 15W wireless charging.",
+    "price": 49.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P073",
+    "name": "Smart LED Floor Lamp",
+    "description": "RGB floor lamp with app control, scenes, and voice assistant support.",
+    "price": 129.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P074",
+    "name": "High-Performance Gaming Laptop",
+    "description": "15.6-inch gaming laptop with RTX graphics, 16GB RAM, and 1TB SSD.",
+    "price": 1799.0,
+    "category": "Computers",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P075",
+    "name": "Smart Ceiling Fan",
+    "description": "Wi-Fi ceiling fan with remote control, dimmable light, and schedule support.",
+    "price": 249.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P076",
+    "name": "Wireless Charging Desk Mat",
+    "description": "Desk mat with integrated 15W wireless charger and cable organizers.",
+    "price": 79.99,
+    "category": "Office",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P077",
+    "name": "Smart Air Conditioner Controller",
+    "description": "IR blaster that turns your regular AC into a smart AC with app control.",
+    "price": 69.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P078",
+    "name": "Gaming Chair with Lumbar Support",
+    "description": "Racing-style gaming chair with adjustable armrests and lumbar pillow.",
+    "price": 229.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P079",
+    "name": "Noise-Isolating Studio Earbuds",
+    "description": "Studio-quality earbuds designed for accurate monitoring and mixing.",
+    "price": 129.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P080",
+    "name": "Smart Sprinkler Controller",
+    "description": "Wi-Fi sprinkler controller that optimizes watering schedules based on weather.",
+    "price": 179.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P081",
+    "name": "Portable Bluetooth Soundbar",
+    "description": "Compact soundbar with Bluetooth connectivity and deep bass.",
+    "price": 149.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P082",
+    "name": "Smart Wi-Fi Router AX6000",
+    "description": "Wi-Fi 6 router with parental controls and advanced QoS.",
+    "price": 349.99,
+    "category": "Networking",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P083",
+    "name": "Smart Robot Lawn Mower",
+    "description": "Robot lawn mower suitable for small to medium gardens with app control.",
+    "price": 899.99,
+    "category": "Outdoors",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P084",
+    "name": "Smart Baby Monitor Camera",
+    "description": "Baby monitor with HD video, night vision, and two-way talk.",
+    "price": 159.99,
+    "category": "Cameras",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P085",
+    "name": "Wireless Fitness Earbuds",
+    "description": "Sweat-resistant true wireless earbuds designed for workouts.",
+    "price": 99.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P086",
+    "name": "Smart Window Blinds Controller",
+    "description": "Motorized controller to automate raising and lowering blinds.",
+    "price": 139.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P087",
+    "name": "4K Streaming Media Player",
+    "description": "Streaming device with support for 4K HDR and all major apps.",
+    "price": 79.99,
+    "category": "TV & Home Theater",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P088",
+    "name": "Smart Thermostat Pro",
+    "description": "Advanced smart thermostat with occupancy sensors and learning algorithms.",
+    "price": 249.99,
+    "category": "Smart Home",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P089",
+    "name": "Noise-Cancelling Travel Headphones",
+    "description": "Foldable over-ear headphones optimized for travel with ANC and long battery life.",
+    "price": 219.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P090",
+    "name": "USB-C Dock with Triple Display",
+    "description": "Docking station that supports up to three external monitors.",
+    "price": 229.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P091",
+    "name": "Smart Multi-Room Speaker",
+    "description": "Wi-Fi speaker that can be grouped with others for multi-room audio.",
+    "price": 199.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P092",
+    "name": "Smart Air Quality Monitor",
+    "description": "Indoor air quality monitor measuring VOC, CO2, temperature, and humidity.",
+    "price": 129.99,
+    "category": "Health",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P093",
+    "name": "Portable Bluetooth Keyboard Case",
+    "description": "Tablet keyboard case with Bluetooth connectivity and adjustable stand.",
+    "price": 79.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P094",
+    "name": "Smart LED Wall Panels",
+    "description": "Modular RGB wall panels with dynamic lighting effects and app control.",
+    "price": 229.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P095",
+    "name": "Wireless Noise-Cancelling Earbuds Pro",
+    "description": "Premium true wireless earbuds with adaptive ANC and transparency mode.",
+    "price": 249.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P096",
+    "name": "Smart Portable Projector 4K",
+    "description": "Portable 4K projector with built-in apps and auto keystone correction.",
+    "price": 699.99,
+    "category": "TV & Home Theater",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P097",
+    "name": "Smart Plug Power Strip",
+    "description": "Power strip with individually controllable smart outlets and surge protection.",
+    "price": 69.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P098",
+    "name": "Wireless Home Theater System",
+    "description": "5.1-channel wireless home theater system with subwoofer.",
+    "price": 899.99,
+    "category": "TV & Home Theater",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P099",
+    "name": "Smart Robot Window Cleaner",
+    "description": "Robot cleaner that automatically cleans glass windows with edge detection.",
+    "price": 299.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P100",
+    "name": "Portable Camping Power Station",
+    "description": "Rechargeable power station for camping with AC, DC, and USB outputs.",
+    "price": 499.99,
+    "category": "Outdoors",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P101",
+    "name": "Smart Alarm Clock",
+    "description": "Alarm clock with sunrise simulation, Bluetooth speaker, and app control.",
+    "price": 89.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P102",
+    "name": "Wireless Travel Router",
+    "description": "Compact travel router with Wi-Fi 6 support and VPN features.",
+    "price": 99.99,
+    "category": "Networking",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P103",
+    "name": "Smart Wearable ECG Monitor",
+    "description": "Wearable ECG monitor for real-time heart rhythm tracking.",
+    "price": 299.99,
+    "category": "Health",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P104",
+    "name": "Noise-Cancelling Studio Headset",
+    "description": "Over-ear studio headset with closed-back design and noise isolation.",
+    "price": 199.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P105",
+    "name": "Smart Gaming Monitor 240Hz",
+    "description": "27-inch gaming monitor with 240Hz refresh rate and G-Sync compatibility.",
+    "price": 549.99,
+    "category": "Gaming",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P106",
+    "name": "Smart Vacuum and Mop Combo",
+    "description": "Robot vacuum and mop with room mapping and no-go zones.",
+    "price": 499.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P107",
+    "name": "Wireless Lavalier Microphone Kit",
+    "description": "Dual wireless lavalier microphones for smartphones and cameras.",
+    "price": 179.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P108",
+    "name": "Smart Electric Kettle",
+    "description": "Electric kettle with temperature presets and smartphone control.",
+    "price": 89.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P109",
+    "name": "Portable Bluetooth Party Speaker",
+    "description": "High-power Bluetooth speaker with lights and microphone input.",
+    "price": 249.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P110",
+    "name": "Smart Pet Feeder",
+    "description": "Automatic pet feeder with app scheduling and portion control.",
+    "price": 159.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P111",
+    "name": "Smart Outdoor Security Camera",
+    "description": "Weatherproof security camera with floodlight and siren.",
+    "price": 219.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P112",
+    "name": "Wireless Multi-Device Keyboard",
+    "description": "Bluetooth keyboard that can switch between three paired devices.",
+    "price": 59.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P113",
+    "name": "Smart Indoor Garden",
+    "description": "Countertop smart garden with LED grow lights and automatic watering.",
+    "price": 199.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P114",
+    "name": "Smart LED Projector Screen",
+    "description": "Motorized projector screen with remote control and memory settings.",
+    "price": 349.99,
+    "category": "TV & Home Theater",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P115",
+    "name": "Wireless Home Intercom System",
+    "description": "Multi-unit wireless intercom system for home communication.",
+    "price": 179.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P116",
+    "name": "Smart Dehumidifier",
+    "description": "App-controlled dehumidifier with humidity sensors and scheduling.",
+    "price": 269.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P117",
+    "name": "Smart Light Switch 3-Pack",
+    "description": "Wi-Fi light switches that replace traditional switches and support 3-way wiring.",
+    "price": 89.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P118",
+    "name": "Portable Bluetooth Conference Speaker",
+    "description": "Speakerphone optimized for conference calls with 360-degree pickup.",
+    "price": 149.99,
+    "category": "Office",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P119",
+    "name": "Smart Wireless Door Sensor",
+    "description": "Contact sensor for doors and windows with real-time notifications.",
+    "price": 29.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P120",
+    "name": "Smart Bike Lock",
+    "description": "Bluetooth-enabled bike lock with tamper alerts and keyless entry.",
+    "price": 99.99,
+    "category": "Outdoors",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P121",
+    "name": "Wireless Gaming Headset 7.1",
+    "description": "Surround sound wireless gaming headset with low-latency connection.",
+    "price": 159.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P122",
+    "name": "Smart LED Mirror",
+    "description": "Bathroom mirror with integrated LED lighting and anti-fog feature.",
+    "price": 299.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P123",
+    "name": "Smart Wi-Fi Power Meter",
+    "description": "Smart plug that tracks power usage and provides energy reports.",
+    "price": 39.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P124",
+    "name": "Wireless Charging Phone Stand",
+    "description": "Adjustable stand with integrated 10W wireless charger.",
+    "price": 39.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P125",
+    "name": "Smart Motion Sensor",
+    "description": "Motion sensor for automations and security alerts in smart homes.",
+    "price": 34.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P126",
+    "name": "Wireless Charging Power Station",
+    "description": "Desktop power station with AC outlets, USB ports, and wireless charging pad.",
+    "price": 119.99,
+    "category": "Office",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P127",
+    "name": "Smart Ceiling Light Panel",
+    "description": "Ultra-thin LED ceiling panel with tunable white and app control.",
+    "price": 189.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P128",
+    "name": "Smart Dash Cam",
+    "description": "Dashboard camera with Wi-Fi, GPS, and cloud backup support.",
+    "price": 199.99,
+    "category": "Cameras",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P129",
+    "name": "Wireless Home Mesh Speaker",
+    "description": "Mesh-enabled speaker that expands multi-room audio coverage.",
+    "price": 179.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P130",
+    "name": "Smart Garden Watering System",
+    "description": "Automated garden watering controller with soil moisture sensors.",
+    "price": 249.99,
+    "category": "Outdoors",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P131",
+    "name": "Wireless Over-Ear Travel Headphones",
+    "description": "Comfortable travel headphones with ANC and folding design.",
+    "price": 209.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P132",
+    "name": "Smart LED Night Light",
+    "description": "Plug-in night light with motion sensor and adjustable brightness.",
+    "price": 19.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P133",
+    "name": "Smart Digital Picture Frame",
+    "description": "Wi-Fi connected digital frame for displaying photos from the cloud.",
+    "price": 179.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P134",
+    "name": "Portable USB Monitor 15.6\"",
+    "description": "Portable 1080p USB monitor with slim design and protective cover.",
+    "price": 219.99,
+    "category": "Computers",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P135",
+    "name": "Smart Kitchen Scale",
+    "description": "Digital kitchen scale with app integration and nutritional tracking.",
+    "price": 49.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P136",
+    "name": "Wireless Business Headset",
+    "description": "Bluetooth headset with dual microphones and noise reduction for calls.",
+    "price": 129.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P137",
+    "name": "Smart Electric Toothbrush",
+    "description": "Rechargeable toothbrush with multiple cleaning modes and app feedback.",
+    "price": 99.99,
+    "category": "Health",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P138",
+    "name": "Smart Dog Collar GPS Tracker",
+    "description": "GPS-enabled collar to track pet location and activity.",
+    "price": 149.99,
+    "category": "Outdoors",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P139",
+    "name": "Smart Air Fryer",
+    "description": "Wi-Fi-enabled air fryer with presets and remote control via app.",
+    "price": 139.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P140",
+    "name": "Wireless ANC Earbuds Lite",
+    "description": "Lightweight ANC earbuds with long battery life and fast charging.",
+    "price": 129.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P141",
+    "name": "Smart Wi-Fi Thermostat Mini",
+    "description": "Compact smart thermostat with remote control and schedules.",
+    "price": 169.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P142",
+    "name": "Wireless Gaming Keyboard TKL",
+    "description": "Tenkeyless wireless gaming keyboard with mechanical switches.",
+    "price": 149.99,
+    "category": "Gaming",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P143",
+    "name": "Smart Wearable Blood Pressure Monitor",
+    "description": "Wearable device for monitoring blood pressure and heart rate.",
+    "price": 229.99,
+    "category": "Health",
+    "stockStatus": "low_stock"
+  },
+  {
+    "productId": "P144",
+    "name": "Smart LED Outdoor String Lights",
+    "description": "Weatherproof string lights with RGB colors and app control.",
+    "price": 99.99,
+    "category": "Outdoors",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P145",
+    "name": "Wireless Charging Mouse Pad",
+    "description": "Mouse pad with integrated wireless charging area for phones.",
+    "price": 49.99,
+    "category": "Accessories",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P146",
+    "name": "Smart Home Energy Monitor",
+    "description": "Whole-home energy monitor that tracks usage in real time.",
+    "price": 299.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P147",
+    "name": "Portable Bluetooth Karaoke Speaker",
+    "description": "Karaoke speaker with wireless microphones and echo effects.",
+    "price": 199.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P148",
+    "name": "Smart Laundry Monitor",
+    "description": "Sensor that notifies you when laundry cycles are finished.",
+    "price": 59.99,
+    "category": "Home Appliances",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P149",
+    "name": "Wireless Clip-On Microphone",
+    "description": "Compact wireless clip-on microphone for content creators.",
+    "price": 129.99,
+    "category": "Audio",
+    "stockStatus": "in_stock"
+  },
+  {
+    "productId": "P150",
+    "name": "Smart Wi-Fi Leak Detector",
+    "description": "Leak detector that alerts you to water leaks around appliances.",
+    "price": 49.99,
+    "category": "Smart Home",
+    "stockStatus": "in_stock"
+  }
+]

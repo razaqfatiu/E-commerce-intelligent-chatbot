@@ -25,12 +25,19 @@ function createEmbeddings() {
 
   const baseUrl = resolveEmbeddingBaseUrl();
 
-  return new OpenAIEmbeddings({
+  const fields = {
     model: process.env.EMBEDDING_MODEL || "text-embedding-3-small",
     dimensions: 1024,
-    apiKey,
-    ...(baseUrl ? { baseUrl } : {})
-  });
+    apiKey
+  };
+
+  if (baseUrl) {
+    return new OpenAIEmbeddings(fields, {
+      basePath: baseUrl
+    });
+  }
+
+  return new OpenAIEmbeddings(fields);
 }
 
 function createPineconeIndex() {

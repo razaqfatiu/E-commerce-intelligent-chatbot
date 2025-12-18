@@ -7,15 +7,14 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "chatbot": "ts-node -r dotenv/config src/chatbot.ts",
-    "init:vector-store": "ts-node -r dotenv/config src/initialize_vector_store.ts",
-    "db:seed": "ts-node -r dotenv/config src/seed.ts"
+    "chatbot": "ts-node --compiler-options '{\"module\":\"CommonJS\"}' -r dotenv/config src/chatbot.ts",
+    "init:vector-store": "ts-node --compiler-options '{\"module\":\"CommonJS\"}' -r dotenv/config src/initialize_vector_store.ts",
+    "db:seed": "ts-node --compiler-options '{\"module\":\"CommonJS\"}' -r dotenv/config src/seed.ts"
   },
   "dependencies": {
     "@langchain/community": "^0.3.0",
     "@langchain/core": "^0.3.0",
     "@langchain/openai": "^0.3.0",
-    "@langchain/pinecone": "^0.0.21",
     "@pinecone-database/pinecone": "^2.2.1",
     "dotenv": "^16.4.5",
     "langfuse": "^3.0.0",
